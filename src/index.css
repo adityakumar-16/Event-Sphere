@@ -1,0 +1,102 @@
+
+.event-search {
+  width: min(500px, 100%);
+  padding: 15px;
+  margin: 0 auto 25px;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid #a78bfa;
+  background: #171729;
+  color: white;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border: 1px solid #a78bfa;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #8b5cf6;
+}
+
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  background: #000b;
+  display: grid;
+  place-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.auth-box {
+  width: min(420px, 100%);
+  background: #171729;
+  border: 1px solid #8b5cf6;
+  border-radius: 16px;
+  padding: 30px;
+  position: relative;
+}
+
+.auth-box h2 {
+  margin-bottom: 12px;
+}
+
+.auth-box p {
+  color: #aaaabe;
+  margin-bottom: 20px;
+}
+
+.auth-box form input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  background: #090914;
+  border: 1px solid #555;
+  border-radius: 8px;
+  color: white;
+}
+
+.auth-box form button {
+  width: 100%;
+  padding: 13px;
+  background: #8b5cf6;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.auth-close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  background: transparent;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+.auth-switch button {
+  background: none;
+  border: none;
+  color: #a78bfa;
+  cursor: pointer;
+}
+
+.auth-message {
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
